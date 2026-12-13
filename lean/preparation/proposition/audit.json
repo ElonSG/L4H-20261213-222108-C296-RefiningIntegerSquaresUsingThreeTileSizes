@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "边长二可用单个方块。被原推论排除的边长一和七由两个条件排除。",
+      "clause": "source-claim",
+      "conclusion": "对符合两个条件的正方形，存在只用边长二、三和五的完整细分。",
+      "definitions": "一块可被若干边长二、三、五的方块细分，半开边界保证相邻块合并时不重叠。",
+      "dependencies": "原引用推论二甲证明充要条件，固定稿通过此结果将一般铺砌化到四种尺寸。",
+      "hypotheses": "当前摘录与冻结目标均限定边长至少二，并明确排除七边长正方形。",
+      "nonvacuity": "五乘五由一个边长五的方块铺满，十一与十三的构造见原引文的证明。",
+      "quantifiers": "对自然数边长全称量化，至少二且不等于七时存在完整的正方形铺砌。",
+      "scope_and_credit": "定理归于原推论的两位作者，固定稿第2节回顾并使用其结果。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "068d34a60ba08cbf49fbc0a305f06adf933f14515ac5a8a67867e1128e73db9d",
+  "repository": "lean4human/L4H-20261213-222108-C296-RefiningIntegerSquaresUsingThreeTileSizes",
+  "reviewer_operation": "site-review-84EzfO3ubse41WLlEYktm2GSPLLZCPiM52I1UxEQ0XA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "固定稿第2节说每个整数边长至少二的正方形可以细分，但边长七除外。新摘录完整引用适用对象与例外，冻结命题保留两项前提。所引推论二甲写出完整适用范围。",
+  "source_digest": "2eb0ead80a4909676fa53094e8856221868d43bb98ed16171bc8a08e6026f006",
+  "target_id": "proposition"
+}
