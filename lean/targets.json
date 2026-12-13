@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "804be24b93e6d9988cab147319853b8884903714e23c35fe77ab4e89f4356a36",
-      "source": {
-        "revision": "8cbb419c936d831023d5ab9defc7e00c4f254267",
-        "path": "README.md",
-        "sha256": "2eb0ead80a4909676fa53094e8856221868d43bb98ed16171bc8a08e6026f006",
-        "authors": [
-          "D. Labrousse",
-          "J. L. Ramírez Alfonsín"
-        ],
-        "locator": "Section 2, square refinement recalled from Corollary 2(a), page 1",
-        "prior_credit": "D. Labrousse and J. L. Ramírez Alfonsín, A Tiling Problem and the Frobenius Number, 2010."
-      },
       "reading": {
         "en": {
           "statement": "Every square with integer side length $s\\ge 2$ and $s\\ne 7$ can be tiled by squares of side lengths $2,3,5$.",
@@ -36,7 +23,44 @@
           "title": "用三种方块细分整数正方形",
           "value": "可在任何更大铺砌中逐块应用细分，并保持外部尺寸。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side lengths two, three, and five are included. Seven is excluded from this implication.",
+        "correspondence": {
+          "conclusion": "Every square with integer side length $s\\ge 2$ and $s\\ne 7$ can be tiled by squares of side lengths $2,3,5$.",
+          "correspondence": "The refinement permits replacing individual tiles in any larger tiling while preserving the outer dimensions.",
+          "definitions": "A tiling is a finite set of axis-parallel squares with integer side lengths, contained in the rectangle. Each point of the half-open rectangle belongs to exactly one half-open square. The model allows real corner coordinates. Along any horizontal or vertical line avoiding tile vertices, successive tile widths or heights are integers, so the relevant tile coordinates are integers.",
+          "hypotheses": "Dimensions and allowed side lengths use the bounds written in the proposition.",
+          "reviewer": "site-review-84EzfO3ubse41WLlEYktm2GSPLLZCPiM52I1UxEQ0XA",
+          "scope": "Section 2, square refinement recalled from Corollary 2(a), page 1",
+          "source_statement": "every square of integer side length at least $2$, except the $7\\times 7$ square"
+        },
+        "dependencies": "Lean natural and real arithmetic, Mathlib finite sets, and the tile coverage definitions in the file.",
+        "domains": "Natural-number dimensions and side lengths, real corner coordinates, and finite tilings.",
+        "evidence": {
+          "audit_sha256": "adf218ebf129f9f81964f2c8ff62f3f2bf0779e740a602f9526b10811b6cf77e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "068d34a60ba08cbf49fbc0a305f06adf933f14515ac5a8a67867e1128e73db9d"
+        },
+        "nonvacuity": "Side length two is represented by a single tile.",
+        "preparer": "site-publication-8cbb419c936d831023d5ab9defc7e00c4f254267",
+        "reviewer": "site-review-84EzfO3ubse41WLlEYktm2GSPLLZCPiM52I1UxEQ0XA",
+        "source_sha256": "2eb0ead80a4909676fa53094e8856221868d43bb98ed16171bc8a08e6026f006",
+        "target_digest": "804be24b93e6d9988cab147319853b8884903714e23c35fe77ab4e89f4356a36"
+      },
+      "source": {
+        "authors": [
+          "D. Labrousse",
+          "J. L. Ramírez Alfonsín"
+        ],
+        "locator": "Section 2, square refinement recalled from Corollary 2(a), page 1",
+        "path": "README.md",
+        "prior_credit": "D. Labrousse and J. L. Ramírez Alfonsín, A Tiling Problem and the Frobenius Number, 2010.",
+        "revision": "8cbb419c936d831023d5ab9defc7e00c4f254267",
+        "sha256": "2eb0ead80a4909676fa53094e8856221868d43bb98ed16171bc8a08e6026f006"
+      },
+      "state": "ready",
+      "target_digest": "804be24b93e6d9988cab147319853b8884903714e23c35fe77ab4e89f4356a36"
     }
   }
 }
