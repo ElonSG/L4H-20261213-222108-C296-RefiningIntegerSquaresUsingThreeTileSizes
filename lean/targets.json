@@ -9,5 +9,34 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-222108-C296-RefiningIntegerSquaresUsingThreeTileSizes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "804be24b93e6d9988cab147319853b8884903714e23c35fe77ab4e89f4356a36",
+      "source": {
+        "revision": "8cbb419c936d831023d5ab9defc7e00c4f254267",
+        "path": "README.md",
+        "sha256": "2eb0ead80a4909676fa53094e8856221868d43bb98ed16171bc8a08e6026f006",
+        "authors": [
+          "D. Labrousse",
+          "J. L. Ramírez Alfonsín"
+        ],
+        "locator": "Section 2, square refinement recalled from Corollary 2(a), page 1",
+        "prior_credit": "D. Labrousse and J. L. Ramírez Alfonsín, A Tiling Problem and the Frobenius Number, 2010."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every square with integer side length $s\\ge 2$ and $s\\ne 7$ can be tiled by squares of side lengths $2,3,5$.",
+          "title": "Refining integer squares using three tile sizes",
+          "value": "The refinement permits replacing individual tiles in any larger tiling while preserving the outer dimensions."
+        },
+        "zh": {
+          "statement": "每个整数边长 $s\\ge 2$ 且 $s\\ne 7$ 的正方形都能用边长为 $2,3,5$ 的正方形铺砌。",
+          "title": "用三种方块细分整数正方形",
+          "value": "可在任何更大铺砌中逐块应用细分，并保持外部尺寸。"
+        }
+      }
+    }
+  }
 }
